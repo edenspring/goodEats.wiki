@@ -21,9 +21,11 @@ GoodEats, a Goodreads clone, helps foodies find their favorite new foods; create
 * Logged in users can edit and delete their own reviews.
 * All users can view a sampling of the most recent reviews.
 
-## 6. Status
-### * Logged in users can choose whether they have made or will make a recipe. 
+---
 
-## 7. Bonus Features
-### * Users can search by recipe, box or tags.
-### * Users can sort recipes by reviews or relevant date.
+6. Status
+* Logged in users can choose whether they have made or will make a recipe. 
+
+7. Bonus Features
+* Users can search by recipe, box or tags.
+* Users can sort recipes by reviews or relevant date.
