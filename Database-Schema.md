@@ -50,6 +50,17 @@ https://dbdiagram.io/d/6089e196b29a09603d129996
 | user_id          | varchar   | not null, foreign key |
 
 # ingredients
-
+| column name      | data type | details               |
+| ---------------- | --------- | --------------------- |
+| id               | integer   | not null, primary key |
+| name             | varchar   | not null              |
+| recipe_id        | integer   | not null, foreign key |
+| measurements     | text      | not null              |
 
 # instructions
+| column name      | data type | details               |
+| ---------------- | --------- | --------------------- |
+| id               | integer   | not null, primary key |
+| specification    | text      | not null              |
+| list_order       | integer   | not null              |
+| recipe_id        | integer   | not null, foreign key |
