@@ -12,7 +12,7 @@ This webapp uses the following API routes to dynamically update the page to crea
 
 ### Recipes
 * A logged out user will be prompted to either log in or register with the site, a demo user button will be shown to provide full functionality. Once authenticated, a user will be shown a list of recipes and given options to choose from
-    * `GET /api/recipes
+    * `GET /api/recipes`
 
 * A logged in user will be able to see specific recipes to view, review and add to their recipes boxes
     * `GET /api/recipes/:id` to view recipes 
