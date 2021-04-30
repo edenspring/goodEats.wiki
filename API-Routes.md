@@ -10,6 +10,18 @@ This webapp uses the following API routes to dynamically update the page to crea
 * A logged in user will be shown a larger list of recipes and be able to click on buttons that redirect them to specific actions or display requested information
     * `GET /api/`
 
+### Log in
+* A logged out user will be shown a form to enter their credentials to log in
+    * `GET /api/login`
+
+### Sign up
+* An unregistered user can access a sign up page to create a new account 
+    * `GET /api/signup`
+
+### Profile
+* A user will be able to view their information and make changes to certain details
+    * `GET /api/users:id`
+
 ### Recipes
 * A logged out user will be prompted to either log in or register with the site, a demo user button will be shown to provide full functionality. Once authenticated, a user will be shown a list of recipes and given options to choose from
     * `GET /api/recipes`
