@@ -30,7 +30,8 @@ This webapp uses the following API routes to dynamically update the page to crea
     * `GET /api/recipes/:id` to view recipes 
 
 * A logged in user will be able to create a new recipe using a form and see it added to the site's database
-    * `POST /api/recipes`
+    * `GET /api/recipes/create` to render a form for recipe creation
+    * `POST /api/recipes/create` to create  new recipe entity in the database
 
 * A logged in user will be able to edit a recipe they created using a form on the site
     * `PUT /api/recipes:id`
