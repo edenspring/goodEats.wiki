@@ -1,3 +1,4 @@
+![Database Schema](https://github.com/edenspring/goodEats/blob/main/goodEatsDBSchema.png)
 https://dbdiagram.io/d/6089e196b29a09603d129996
 
 # users
