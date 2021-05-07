@@ -70,7 +70,7 @@
     * So I can like the recipe or add to my recipe boxes.
 * I would like to add my own reviews to recipes.
     * So other users can like or add to their recipe boxes.
-* I would like to be able to delete my own reviews.
+* I would like to be able to delete or edit my own reviews.
     * So that I can remove what I said or correct a mistake.
 
 # Recipe Boxes
